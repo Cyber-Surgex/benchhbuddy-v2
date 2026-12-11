@@ -1,0 +1,6 @@
+node_modules/
+.next/
+.env*.local
+*.tsbuildinfo
+eval/photos/*
+!eval/photos/.gitkeep

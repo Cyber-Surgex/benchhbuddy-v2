@@ -1,0 +1,8 @@
+{
+  "name": "benchbuddy",
+  "version": "2.4.0",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start", "test": "node --experimental-strip-types --test tests/*.test.mts", "eval": "node scripts/eval.mjs" },
+  "dependencies": { "@google/genai": "^1.11.0", "lucide-react": "^0.468.0", "next": "15.5.29", "openai": "^5.8.2", "react": "19.3.1", "react-dom": "19.3.1" },
+  "devDependencies": { "@tailwindcss/postcss": "^4.1.11", "@types/node": "^22.16.5", "@types/react": "^19.1.8", "@types/react-dom": "^19.1.7", "tailwindcss": "^4.1.11", "typescript": "^5.9.2" }
+}
